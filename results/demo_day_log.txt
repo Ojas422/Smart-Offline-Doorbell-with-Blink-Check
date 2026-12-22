@@ -1,0 +1,48 @@
+2026-12-10 10:04:29 | Possible spoof: looks like Ojas but never blinked
+2026-12-10 10:04:30 | Known: Ojas (live)
+2026-12-10 10:10:52 | Known: Ojas (live)
+2026-12-10 10:11:03 | Possible spoof: looks like Ojas but never blinked
+2026-12-10 10:11:11 | Known: Ojas (live)
+2026-12-10 10:11:20 | Possible spoof: looks like Ojas but never blinked
+2026-12-10 10:11:26 | Known: Ojas (live)
+2026-12-10 10:11:38 | Known: Munir (live)
+2026-12-10 10:11:43 | Known: Ojas (live)
+2026-12-10 10:12:09 | Possible spoof: looks like Ojas but never blinked
+2026-12-10 10:13:11 | Known: Ojas (live)
+2026-12-10 10:13:12 | Unknown visitor
+2026-12-10 10:13:26 | Known: Ojas (live)
+2026-12-10 10:13:41 | Known: Ojas (live)
+2026-12-10 10:14:11 | Unknown visitor
+2026-12-10 10:14:11 | Known: Ojas (live)
+2026-12-10 10:14:26 | Known: Ojas (live)
+2026-12-10 10:14:58 | Known: Ojas (live)
+2026-12-10 10:15:13 | Possible spoof: looks like Ojas but never blinked
+2026-12-10 10:15:28 | Possible spoof: looks like Ojas but never blinked
+2026-12-10 10:15:30 | Known: Ojas (live)
+2026-12-10 10:15:54 | Known: Ojas (live)
+2026-12-10 10:16:05 | Possible spoof: looks like Ojas but never blinked
+2026-12-10 10:16:09 | Known: Ojas (live)
+2026-12-10 10:16:24 | Known: Ojas (live)
+2026-12-10 10:16:40 | Known: Ojas (live)
+2026-12-10 10:17:12 | Possible spoof: looks like Ojas but never blinked
+2026-12-10 10:17:45 | Possible spoof: looks like Ojas but never blinked
+2026-12-10 10:17:56 | Known: Ojas (live)
+2026-12-10 10:18:02 | Unknown visitor
+2026-12-10 10:18:11 | Known: Munir (live)
+2026-12-10 10:18:17 | Unknown visitor
+2026-12-10 10:18:26 | Possible spoof: looks like Ojas but never blinked
+2026-12-10 10:18:30 | Known: Ojas (live)
+2026-12-10 10:46:27 | Possible spoof: looks like Ojas but never blinked
+2026-12-10 10:46:34 | Known: Ojas (live)
+2026-12-10 10:46:35 | Unknown visitor
+2026-12-10 10:46:49 | Known: Ojas (live)
+2026-12-10 10:46:55 | Known: Munir (live)
+2026-12-10 10:47:06 | Possible spoof: looks like Ojas but never blinked
+2026-12-10 10:47:07 | Known: Ojas (live)
+2026-12-10 11:18:11 | Unknown visitor
+2026-12-10 11:18:17 | Possible spoof: looks like Ojas but never blinked
+2026-12-10 11:18:18 | Known: Ojas (live)
+2026-12-10 11:18:26 | Unknown visitor
+2026-12-10 11:18:29 | Known: Munir (live)
+2026-12-10 11:18:34 | Possible spoof: looks like Ojas but never blinked
+2026-12-10 11:18:49 | Unknown visitor
