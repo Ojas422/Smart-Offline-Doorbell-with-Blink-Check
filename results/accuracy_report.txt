@@ -1,0 +1,18 @@
+Face recognition accuracy (YuNet + SFace, cosine similarity)
+enrolled people: Munir, Ojas (10, 15 enrollment embeddings)
+test photos: 56 with a face (56 known, 0 unknown), 4 with no face found (6.7% failure to detect)
+
+at threshold 0.363:
+  accuracy             82.1%  (46/56)   95% CI 70.2-90.0%
+  FRR (family out)     17.9%  (10/56)   95% CI 10.0-29.8%
+  wrong person          0.0%  (0/56)
+
+ROC AUC: 0.9825   EER: 5.4% at threshold 0.234
+best accuracy on this test set: 96.4% at threshold 0.20
+genuine scores: mean 0.527, min 0.157   impostor scores: mean 0.129, max 0.293
+
+confusion matrix (rows = true, columns = predicted):
+          Munir     Ojas      unknown   
+Munir     22        0         8         
+Ojas      0         24        2         
+unknown   0         0         0         
