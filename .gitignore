@@ -1,1 +1,13 @@
-#### ignore
+# big model files, download with download_models.py
+models/
+
+# photos of people + face data + snapshots, keep these private
+photos/
+test_photos/
+data/
+events/
+
+venv/
+__pycache__/
+.DS_Store
+camera_test.jpg
