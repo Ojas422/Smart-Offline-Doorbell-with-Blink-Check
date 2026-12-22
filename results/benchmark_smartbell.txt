@@ -1,0 +1,17 @@
+device: Raspberry Pi 4 Model B Rev 1.4 (aarch64)
+cpu: Cortex-A72, 4 cores, RAM 7.64 GB
+python 3.11.18, opencv 4.10.0, mediapipe 0.10.18, numpy 1.26.4
+frames: 100 (100 with a face), model loading 1.83 s
+
+latency (ms)       mean    std  median    p95    max
+person            178.9    5.6   177.3  183.0  229.7
+face               83.6    0.7    83.5   84.6   87.9
+embedding          63.2    0.8    63.2   64.5   66.4
+blink              75.4    0.8    75.1   77.0   77.5
+pipeline          401.1    5.9   399.7  406.0  452.8
+full pipeline: about 2.49 frames/sec
+
+memory (MB): before models 110.2, after loading 222.9, while running 347.5, peak 347.2
+CPU use: 198.7% of one core
+temperature: 45.7 C -> 59.4 C, throttled: throttled=0x0
+model files (MB): efficientdet_lite0.tflite 4.6, face_detection_yunet_2023mar.onnx 0.23, face_landmarker.task 3.76, face_recognition_sface_2021dec.onnx 38.7
