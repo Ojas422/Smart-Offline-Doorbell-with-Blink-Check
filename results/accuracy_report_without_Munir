@@ -1,0 +1,18 @@
+Face recognition accuracy (YuNet + SFace, cosine similarity)
+enrolled people: Ojas (15 enrollment embeddings)
+test photos: 56 with a face (26 known, 30 unknown), 4 with no face found (6.7% failure to detect)
+
+at threshold 0.363:
+  accuracy             96.4%  (54/56)   95% CI 87.9-99.0%
+  FAR (stranger in)     0.0%  (0/30)   95% CI 0.0-11.4%
+  FRR (family out)      7.7%  (2/26)   95% CI 2.1-24.1%
+  wrong person          0.0%  (0/26)
+
+ROC AUC: 0.9987   EER: 0.0% at threshold 0.294
+best accuracy on this test set: 100.0% at threshold 0.30
+genuine scores: mean 0.565, min 0.330   impostor scores: mean 0.151, max 0.293
+
+confusion matrix (rows = true, columns = predicted):
+          Ojas      unknown   
+Ojas      24        2         
+unknown   0         30        
